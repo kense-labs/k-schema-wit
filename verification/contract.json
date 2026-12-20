@@ -1,0 +1,8 @@
+{
+  "scope": "WebAssembly Component Model WIT 世界定义解析器 (package/world/import/export)，校验 kebab-case 名称与合法指令。",
+  "domain": "覆盖合法 package/world、import/export 声明、非法大写标识符与未闭合花括号共 32 组样本。",
+  "mutant": [
+    "if !core::is_kebab(wname) {",
+    "if !core::is_kebab(wname) && false {"
+  ]
+}
