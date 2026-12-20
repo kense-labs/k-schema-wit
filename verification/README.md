@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `f0ab088cd8252bd4674fd1036edd419554f98e77`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `e42920493687c4a6eb6f9c2ca4d016c2af31ee47`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为WebAssembly Component Model WIT 世界定义解析器 (package/world/import/export)，校验 kebab-case 名称与合法指令。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 1 个，为假的有 15 个。
 - 输入边界为覆盖合法 package/world、import/export 声明、非法大写标识符与未闭合花括号共 32 组样本。
