@@ -10,5 +10,8 @@ fn main() {
     // Uppercase name violates WIT kebab-case rule
     let rc_k = schema_wit::read_world("world BadName {\n  export run;\n}", w);
     assert(rc_k == 1 && schema_wit::wit_diagnostic(rc_k) == "invalid_kebab_name");
+    assert(schema_wit::read_world("package kense:http;\n", w) == 3);
+    assert(schema_wit::wit_diagnostic(2) == "syntax_error");
+    assert(schema_wit::wit_diagnostic(3) == "missing_world");
     print("E2E OK");
 }
