@@ -1,6 +1,6 @@
 # k-schema-wit
 
-K0394 · 组件接口解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0394 · 组件接口解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 WebAssembly Component Model WIT 世界定义解析器 (package/world/import/export)，校验 kebab-case 名称与合法指令。
 
@@ -11,7 +11,7 @@ WebAssembly Component Model WIT 世界定义解析器 (package/world/import/expo
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import schema_wit;`：
 
 ```sh
-k add kense-labs/k-schema-wit --version "^0.1.0"
+k add kense-labs/k-schema-wit --version "^0.1.1"
 k lock
 k audit
 ```
