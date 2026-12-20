@@ -1,4 +1,4 @@
-namespace core;
+namespace schema_wit_core;
 
 import std;
 

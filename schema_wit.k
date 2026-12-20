@@ -1,7 +1,7 @@
 namespace schema_wit;
 
 import std;
-import .internal.core;
+import .internal.schema_wit_core;
 
 struct WitWorld {
     pkg:        u8[..47] = "",
@@ -31,7 +31,7 @@ fn read_world(wit: const u8[:], out: WitWorld&) -> i64 {
             next.pkg = p;
         } else if !in_world && starts_with(line, "world ") && ends_with(line, "{") {
             let wname = trim(line[6..line.len - 1]);
-            if !core::is_kebab(wname) {
+            if !schema_wit_core::is_kebab(wname) {
                 return 1;
             }
             next.world_name = wname;
@@ -41,11 +41,11 @@ fn read_world(wit: const u8[:], out: WitWorld&) -> i64 {
             closed = true;
         } else if in_world && starts_with(line, "import ") && ends_with(line, ";") {
             let nm = trim(line[7..line.len - 1]);
-            if !core::is_kebab(nm) { return 1; }
+            if !schema_wit_core::is_kebab(nm) { return 1; }
             next.imports += 1;
         } else if in_world && starts_with(line, "export ") && ends_with(line, ";") {
             let nm = trim(line[7..line.len - 1]);
-            if !core::is_kebab(nm) { return 1; }
+            if !schema_wit_core::is_kebab(nm) { return 1; }
             next.exports += 1;
         } else {
             return 2;
