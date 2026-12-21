@@ -2,7 +2,7 @@ namespace schema_wit_core;
 
 import std;
 
-fn is_kebab(s: const u8[:]) -> bool {
+inline fn is_kebab(s: const u8[:]) -> bool {
     if s.len == 0 || s.len > 31 { return false; }
     for i in s.len {
         let b = s[i];
